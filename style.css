@@ -116,15 +116,18 @@ footer a:hover{
 
 /* --TABELLA GARE-- */
 .gare-section{
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
 	padding: 60px 10%;
 }
 
 .gare-section h1{
 	color: var(--primary-text);
+	text-align: center;
+}
+
+.gare{
+	display: flex;
+	justify-content: center;
+	align-item: center;	
 }
 
 table{
@@ -132,7 +135,7 @@ table{
 	justify-content: center;
 }
 
-th, td{
+th, td {	
 	border: 1px solid var(--secondary-text);
 	color: var(--secondary-text);
 	padding: 12px;
@@ -188,21 +191,15 @@ th, td{
 		z-index: 100;
 	}
 	
-	table{
-		margin: 0 0 10px 0;
-	}
-
 	th, td{
-		padding: 4px;
-	}
+		padding: 7px;
+	}	
 	
 	.premio-grid{
 		display: grid;
 		grid-template-columns: repeat(1, 1fr);
 		gap: 1.5rem;
 	}	
-
-	
 }
 
 
