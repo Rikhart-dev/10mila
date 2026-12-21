@@ -189,6 +189,10 @@ th, td{
 		top: 0;
 		z-index: 100;
 	}
+
+	th, td{
+		padding: 5px;
+	}
 	
 	.premio-grid{
 		display: grid;
