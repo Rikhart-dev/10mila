@@ -120,7 +120,6 @@ footer a:hover{
 	flex-direction: column;
 	justify-content: center;
 	align-items: center;
-	text-align: center;
 	padding: 12px;
 }
 
@@ -137,7 +136,7 @@ table{
 th, td{
 	border: 1px solid var(--secondary-text);
 	color: var(--secondary-text);
-	padding: 9px;
+	padding: 12px;
 }
 
 /* --IL PREMIO-- */
@@ -189,9 +188,13 @@ th, td{
 		top: 0;
 		z-index: 100;
 	}
+	
+	table{
+		margin: 0 0 10px 0;
+	}
 
 	th, td{
-		padding: 4px;
+		padding: 4px;17:06 21/12/2026
 	}
 	
 	.premio-grid{
