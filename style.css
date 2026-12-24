@@ -10,6 +10,10 @@
 	font-family: Arial;
 }
 
+h1{
+	color: var(--primary-text);
+}
+
 /* --BARRA DI NAVIGAZIONE-- */
 .navbar-section{
 	display: flex;
@@ -114,31 +118,57 @@ footer a:hover{
 	text-decoration: underline;
 }
 
-/* --TABELLA GARE-- */
-.gare-section{
-	padding: 60px 10%;
-}
-
+/* --GARE-- */
 .gare-section h1{
-	color: var(--primary-text);
 	text-align: center;
 }
 
-.gare{
-	display: flex;
-	justify-content: center;
-	align-item: center;	
+.gare-grid{
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 40px;
+	margin: 0 0 60px 0;
 }
 
-table{
-	border-collapse: collapse;
-	justify-content: center;
+.gare-card{
+	background-color: var(--bg-light);	
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+	border: 2px solid var(--secondary-text);
 }
 
-th, td {	
-	border: 1px solid var(--secondary-text);
+.gare-card:hover{
+	transform: translateY(-5px);
+	box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.gare-card h2{
 	color: var(--secondary-text);
-	padding: 12px;
+	border-bottom: 1px solid var(--secondary-text);
+	text-align: center;
+}
+
+
+.gare-info{
+	padding: 25px;
+}
+
+.gare-info h2{
+	margin-bottom: 10px;
+	font-size: 1.4rem;
+}
+
+.gare-info p{
+	color: var(--text-dark);
+	font-size: 0.95rem;
+}
+
+.tags{
+	dispaly: flex;
+	gap: 10px;
+	flex-wrap: wrap;
+	margin-bottom: 20px; 
 }
 
 /* --IL PREMIO-- */
@@ -164,9 +194,13 @@ th, td {
 .premio-item h2{
 	color: var(--secondary-text);
 	border-bottom: 1px solid var(--secondary-text);
+	text-align: center;
 }
 
 .premio-item img{
+	display: block;
+	margin: 0 auto;
+	max-width: 100%;
 	width: 250px;
 	height: auto;
 }
@@ -199,7 +233,9 @@ th, td {
 		display: grid;
 		grid-template-columns: repeat(1, 1fr);
 		gap: 1.5rem;
-	}	
+	}
+
+	
 }
 
 
